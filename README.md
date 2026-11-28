@@ -30,3 +30,6 @@ git push
 | # | الاسم | الوصف | الحالة |
 |---|-------|-------|--------|
 | 000 | [template](experiments/000-template) | قالب لبدء تجربة جديدة | — |
+| — | [StreamAudioCore](experiments/StreamAudioCore) | submodule من [aasanea/StreamAudioCore-](https://github.com/aasanea/StreamAudioCore-) | خارجي |
+
+> بعد استنساخ المستودع، اجلب الـ submodules بـ: `git submodule update --init`

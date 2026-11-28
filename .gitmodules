@@ -1,0 +1,3 @@
+[submodule "experiments/StreamAudioCore"]
+	path = experiments/StreamAudioCore
+	url = https://github.com/aasanea/StreamAudioCore-.git
